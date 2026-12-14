@@ -1,14 +1,24 @@
-# Amelia Hinsen's Biography
+## Hi, I'm Kateryna
 
-👋Hello, I'm Amelia Hinsen, an active student learning Python programming at "Logica_school." 
-I already have expertise in three Python libraries: Turtle, PyQt5, and Pygame.
+I'm learning programming and looking for my first role in tech. I live in Granada, Spain.
 
-💻I've always been fascinated by programming languages, and my future plans include mastering languages like HTML, CSS, JavaScript, Java, React, TypeScript, and Next.js. 
-I believe expanding my language toolkit will make me a more effective developer.
+### Learning now
+- Python: "Programming for Everybody" (University of Michigan) on Prometheus
+- Software testing: uTest Academy
 
-✨You can reach me via email at amelia_hinsen@tutanota.com. 
-My initial repository, "Calculator_on_PyQt5," showcases my interest and progress in programming. [https://github.com/Ketrins/calculator_PyQt5]
+### Completed
+- Python Start, 2 years at Logika school (PyQt, Pygame, JSON, data structures)
+- Web Development for Beginners: HTML and CSS (Stepik)
+- Google AI Essentials (Google, Coursera)
 
-🏫Currently in my second year at "Logica_school," I continue to deepen my knowledge and refine my skills.
+### Projects
+- [Smart_Notes](https://github.com/Ketrins/Smart_Notes): note-taking app with tags and search (Python, PyQt5)
+- [calculator_PyQt5](https://github.com/Ketrins/calculator_PyQt5): desktop calculator (Python, PyQt5)
+- [PIL_editor_py](https://github.com/Ketrins/PIL_editor_py): simple image editor (Python, Pillow)
+- Nasha Korzinka: private shopping list web app for two people (JavaScript, Supabase, AI). Built with an AI assistant.
 
-📁Follow my achievements and interests in the programming world on my Twitter: @amelia_hinsen.
+### Languages
+Ukrainian and Russian (native), English and Spanish (A2)
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/kateryna-pavlunenko)
